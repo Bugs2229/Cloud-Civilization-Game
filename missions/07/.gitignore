@@ -1,0 +1,15 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+tfplan
+*.tfplan
+crash.log
+.env
+.env.*
+*.pem
+credentials
+.obsidian/workspace*.json
+# Keep .terraform.lock.hcl in Git after running real terraform init.
